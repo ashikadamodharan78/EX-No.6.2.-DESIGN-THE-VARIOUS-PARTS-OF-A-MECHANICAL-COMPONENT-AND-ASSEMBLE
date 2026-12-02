@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
+## DATE:30/11/26
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -24,30 +24,29 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+<img width="300" height="200" alt="Screenshot 2026-12-02 155201" src="https://github.com/user-attachments/assets/c42bdad6-f479-4fe0-9032-f6f9a90af64c" />
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+<img width="300" height="200" alt="Screenshot 2026-12-02 155217" src="https://github.com/user-attachments/assets/ac159f93-f7b9-4cf9-9b43-a19031c2a623" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+<img width="300" height="200" alt="Screenshot 2026-12-02 155235" src="https://github.com/user-attachments/assets/214ddb4c-09f6-49a8-9b62-39af66f6ada4" />
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+<img width="300" height="200" alt="Screenshot 2026-12-02 155253" src="https://github.com/user-attachments/assets/21bed95d-2660-49c5-b32e-8c7a83fb93a0" />
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+1.Choose a plane, draw the main outline, and set the outer dimensions.                                                                                                                      
+2.Finish the sketch and extrude it to the base thickness.                                                                                                                                   
+3.Sketch on a face, draw any raised bosses or connecting shapes, and extrude them.                                                                                                          
+4.Sketch any side lugs or ears and extrude them onto the part.                                                                                                                              
+5.Draw circles at the hole positions and use Extrude Cut through the part.                                                                                                                  
+6.Apply Fillet to round sharp corners and edges.
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+
+
 
 ## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+<img width="300" height="200" alt="Screenshot 2026-12-02 155144" src="https://github.com/user-attachments/assets/a0086fb8-2400-4b21-9db1-dd8d4a9f005b" />
 
 ## OUTPUT:
+<img width="300" height="200" alt="Screenshot 2026-12-02 155720" src="https://github.com/user-attachments/assets/1a2ef43e-3c60-4e62-a67f-e0c84589e745" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
